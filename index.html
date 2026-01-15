@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aayush Divase — Founder in formation with interests in finance, technology, and culture.">
+    <title>Aayush Divase</title>
+
+    <!-- Fonts - Using bold condensed and editorial serif like Lando -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-brand">
+            <span class="nav-logo">AD</span>
+        </div>
+        <div class="nav-actions">
+            <a href="#contact" class="nav-btn">Connect</a>
+            <button class="nav-menu-btn" id="menu-toggle">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Full Screen Menu -->
+    <div class="menu-overlay" id="menu-overlay">
+        <div class="menu-content">
+            <a href="#hero" class="menu-link" data-text="Home">Home</a>
+            <a href="#about" class="menu-link" data-text="About">About</a>
+            <a href="#interests" class="menu-link" data-text="Interests">Interests</a>
+            <a href="#reading" class="menu-link" data-text="Reading">Reading</a>
+            <a href="#contact" class="menu-link" data-text="Contact">Contact</a>
+        </div>
+    </div>
+
+    <!-- Scene 1: Hero -->
+    <section class="section section-hero" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-content">
+            <div class="hero-meta">
+                <span class="hero-location">Tempe, AZ</span>
+                <span class="hero-divider"></span>
+                <span class="hero-status">Founder in Formation</span>
+            </div>
+            <h1 class="hero-name">
+                <span class="hero-name-line" data-text="AAYUSH">AAYUSH</span>
+                <span class="hero-name-line accent" data-text="DIVASE">DIVASE</span>
+            </h1>
+            <p class="hero-tagline">Finance. Technology. Culture.</p>
+        </div>
+        <div class="hero-scroll">
+            <div class="hero-scroll-line"></div>
+            <span class="hero-scroll-text">Scroll to explore</span>
+        </div>
+        <div class="hero-signature">
+            <svg viewBox="0 0 200 60" class="signature-svg">
+                <path d="M10 45 Q30 10 50 35 T90 30 Q110 25 130 40 T170 35 Q190 30 195 40" stroke="currentColor"
+                    fill="none" stroke-width="2" stroke-linecap="round" class="signature-path" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Scene 2: Identity -->
+    <section class="section section-about" id="about">
+        <div class="about-container">
+            <div class="about-label">
+                <span class="label-number">01</span>
+                <span class="label-text">Identity</span>
+            </div>
+            <div class="about-content">
+                <p class="about-text">
+                    He grew up in <span class="highlight-box">Pune</span>.
+                </p>
+                <p class="about-text">
+                    He studies Supply Chain Management and Finance in <span class="highlight-box">Tempe</span>.
+                </p>
+                <p class="about-text">
+                    He operates at the intersection of consumer behavior, technology, and personal agency.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 3: Quote/Philosophy -->
+    <section class="section section-quote" id="philosophy">
+        <div class="quote-container">
+            <blockquote class="quote-text">
+                <span class="quote-mark">"</span>
+                He believes agency matters. He values self-education. He thinks ambition is underrated.
+                <span class="quote-mark">"</span>
+            </blockquote>
+            <div class="quote-beliefs">
+                <span class="belief-item">Long timelines</span>
+                <span class="belief-divider">·</span>
+                <span class="belief-item">Taste over trend</span>
+                <span class="belief-divider">·</span>
+                <span class="belief-item">Earned confidence</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 4: Interests Grid -->
+    <section class="section section-interests" id="interests">
+        <div class="interests-header">
+            <h2 class="section-title-huge">INTERESTS</h2>
+        </div>
+        <div class="interests-grid">
+            <div class="interest-card" data-category="finance">
+                <span class="interest-label">Finance</span>
+            </div>
+            <div class="interest-card" data-category="finance">
+                <span class="interest-label">Valuation</span>
+            </div>
+            <div class="interest-card" data-category="tech">
+                <span class="interest-label">Software</span>
+            </div>
+            <div class="interest-card large" data-category="culture">
+                <span class="interest-label">Nightlife Culture</span>
+            </div>
+            <div class="interest-card" data-category="psychology">
+                <span class="interest-label">Consumer Psychology</span>
+            </div>
+            <div class="interest-card" data-category="culture">
+                <span class="interest-label">India</span>
+            </div>
+            <div class="interest-card accent" data-category="mindset">
+                <span class="interest-label">Ambition</span>
+            </div>
+            <div class="interest-card accent" data-category="mindset">
+                <span class="interest-label">Agency</span>
+            </div>
+            <div class="interest-card" data-category="culture">
+                <span class="interest-label">Aesthetics</span>
+            </div>
+            <div class="interest-card" data-category="finance">
+                <span class="interest-label">Markets</span>
+            </div>
+            <div class="interest-card" data-category="strategy">
+                <span class="interest-label">Networks</span>
+            </div>
+            <div class="interest-card" data-category="culture">
+                <span class="interest-label">Taste</span>
+            </div>
+            <div class="interest-card" data-category="tech">
+                <span class="interest-label">Technology</span>
+            </div>
+            <div class="interest-card large" data-category="mindset">
+                <span class="interest-label">Self Education</span>
+            </div>
+            <div class="interest-card" data-category="strategy">
+                <span class="interest-label">Career Strategy</span>
+            </div>
+            <div class="interest-card" data-category="strategy">
+                <span class="interest-label">Visa Strategy</span>
+            </div>
+            <div class="interest-card" data-category="culture">
+                <span class="interest-label">Narrative</span>
+            </div>
+            <div class="interest-card" data-category="culture">
+                <span class="interest-label">Global Cities</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 5: Reading (Dark Section) -->
+    <section class="section section-reading dark" id="reading">
+        <div class="reading-container">
+            <div class="reading-header">
+                <span class="reading-label">Currently</span>
+                <h2 class="reading-title">Reading & Study</h2>
+            </div>
+            <div class="reading-list">
+                <article class="reading-item">
+                    <span class="reading-type">BOOK</span>
+                    <h3 class="reading-name">The Almanack of Naval Ravikant</h3>
+                </article>
+                <article class="reading-item">
+                    <span class="reading-type">BOOK</span>
+                    <h3 class="reading-name">Zero to One</h3>
+                </article>
+                <article class="reading-item">
+                    <span class="reading-type">BOOK</span>
+                    <h3 class="reading-name">The Intelligent Investor</h3>
+                </article>
+                <article class="reading-item">
+                    <span class="reading-type">PAPER</span>
+                    <h3 class="reading-name">Attention Is All You Need</h3>
+                </article>
+                <article class="reading-item">
+                    <span class="reading-type">CHANNEL</span>
+                    <h3 class="reading-name">Patrick Boyle</h3>
+                </article>
+                <article class="reading-item">
+                    <span class="reading-type">PODCAST</span>
+                    <h3 class="reading-name">Acquired</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 6: Direction -->
+    <section class="section section-direction" id="direction">
+        <div class="direction-container">
+            <div class="direction-header">
+                <span class="direction-number">06</span>
+                <h2 class="direction-title">Direction of Travel</h2>
+            </div>
+            <div class="direction-items">
+                <div class="direction-item">
+                    <div class="direction-bullet"></div>
+                    <p>He is exploring opportunities at the intersection of finance and technology.</p>
+                </div>
+                <div class="direction-item">
+                    <div class="direction-bullet"></div>
+                    <p>He is developing consumer-facing ideas around social coordination.</p>
+                </div>
+                <div class="direction-item">
+                    <div class="direction-bullet"></div>
+                    <p>He is preparing for a global career path after Spring 2026.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 7: Targets -->
+    <section class="section section-targets" id="targets">
+        <h2 class="targets-title-bg">TARGETS</h2>
+        <div class="targets-grid">
+            <div class="target-card">
+                <span class="target-num">01</span>
+                <p class="target-goal">Graduate Spring 2026.</p>
+            </div>
+            <div class="target-card featured">
+                <span class="target-num">02</span>
+                <p class="target-goal">Break into finance at $120K+ comp.</p>
+            </div>
+            <div class="target-card">
+                <span class="target-num">03</span>
+                <p class="target-goal">Expand global network density.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 8: Proof (Dark Section) -->
+    <section class="section section-proof dark" id="proof">
+        <div class="proof-container">
+            <div class="proof-label">Proof of Work</div>
+            <div class="proof-grid">
+                <div class="proof-card">
+                    <div class="proof-icon">📊</div>
+                    <div class="proof-redacted">
+                        <div class="redact-line"></div>
+                        <div class="redact-line short"></div>
+                        <div class="redact-line medium"></div>
+                    </div>
+                    <span class="proof-tag">Valuation Model</span>
+                </div>
+                <div class="proof-card">
+                    <div class="proof-terminal">
+                        <div class="term-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="term-lines">
+                            <div class="term-line">$ ████████</div>
+                            <div class="term-line dim">→ ████</div>
+                            <div class="term-line accent">✓ Done</div>
+                        </div>
+                    </div>
+                    <span class="proof-tag">Terminal</span>
+                </div>
+                <div class="proof-card">
+                    <div class="proof-chart">
+                        <div class="bar" style="height: 40%"></div>
+                        <div class="bar accent" style="height: 75%"></div>
+                        <div class="bar" style="height: 55%"></div>
+                        <div class="bar accent" style="height: 90%"></div>
+                        <div class="bar" style="height: 60%"></div>
+                    </div>
+                    <span class="proof-tag">Analytics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 9: Origins -->
+    <section class="section section-origins" id="origins">
+        <div class="origins-container">
+            <div class="origin-item">
+                <span class="origin-year">2004</span>
+                <span class="origin-text">Born in Pune.</span>
+            </div>
+            <div class="origin-item">
+                <span class="origin-year">NOW</span>
+                <span class="origin-text">Based in Tempe.</span>
+            </div>
+            <div class="origin-item">
+                <span class="origin-year">STUDY</span>
+                <span class="origin-text">SCM & Finance.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 10: Contact -->
+    <section class="section section-contact dark" id="contact">
+        <div class="contact-container">
+            <h2 class="contact-title">GET IN TOUCH</h2>
+            <div class="contact-links">
+                <a href="mailto:aayush@example.com" class="contact-btn">
+                    <span class="btn-text">Email</span>
+                    <span class="btn-icon">→</span>
+                </a>
+                <a href="https://linkedin.com/in/aayushdivase" target="_blank" rel="noopener"
+                    class="contact-btn accent">
+                    <span class="btn-text">LinkedIn</span>
+                    <span class="btn-icon">→</span>
+                </a>
+            </div>
+            <div class="contact-footer">
+                <span class="footer-copyright">© 2026 Aayush Divase</span>
+                <span class="footer-location">Tempe, AZ</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
